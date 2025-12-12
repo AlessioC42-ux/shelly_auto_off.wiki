@@ -16,8 +16,8 @@ The script operates based on a three-stage logic:
    * **Confirmation:** If the power repeatedly increases during this delay (isHeatingConfirmed), the cycle is confirmed as valid. If the power drops too soon without confirmation, the script aborts and resets.  
 3. **Monitoring Phase (MONITORING):**  
    * After the delay elapses, the actual standby monitoring begins for the duration of CHECK\_DURATION\_MINUTES (e.g., 20 minutes).  
-   * **Successful Shutdown:** If the power consumption remains below a very low threshold (standby) throughout the entire monitoring phase, the Shelly is switched off.  
-   * **Emergency Shutdown:** If the power consumption rises again above the POWER\_ACTIVE\_THRESHOLD during this phase (e.g., if the device is restarted), the Shelly is immediately switched off (Emergency Stop).
+   * **Successful Shutdown:** If the power consumption remains below the threshold (standby) throughout the entire monitoring phase, the Shelly won't switch off, because the device is then regulary switched off.  
+   * **Emergency Shutdown:** If the power consumption rises again above the POWER\_ACTIVE\_THRESHOLD during this phase, the Shelly is immediately switched off (Emergency Stop).
 
 ## **Configuration**
 
